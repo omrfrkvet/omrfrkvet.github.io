@@ -1,0 +1,21 @@
+/* VetMobil tanıtım ve gizlilik sayfaları: ortak görünüm (uygulama simgesinin yeşili) */
+:root { color-scheme: light dark; --zemin: light-dark(#f4f6f3, #131814); --yazi: light-dark(#182019, #e4ebe5); --soluk: light-dark(#4d5b50, #a5b3a8);
+  --kart: light-dark(#ffffff, #1d2520); --cizgi: light-dark(#d3dbd4, #35413a); --yes: #1e7e34; --bag: light-dark(#17652a, #86d39b); }
+:root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--zemin); color: var(--yazi); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+a { color: var(--bag); } h1, h2, h3 { line-height: 1.2; margin: 0; } h2 { font-size: 24px; } h3 { font-size: 18px; }
+header { background: var(--yes); color: #fff; } header a { color: #fff; }
+.ic { max-width: 940px; margin: 0 auto; padding: 28px 20px; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; } nav b { font-size: 19px; margin-inline-end: auto; }
+.giris { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 32px; align-items: center; padding-block: 24px 44px; }
+.giris h1 { font-size: clamp(32px, 6vw, 46px); } .giris p { font-size: 19px; margin: 14px 0 0; }
+.telefon { background: #dde1e5; color: #212529; border: 8px solid #14281a; border-radius: 28px; overflow: hidden; max-width: 310px; width: 100%; margin: 0 auto; font-size: 14px; line-height: 1.35; }
+.telefon strong { display: block; background: #1a66d0; color: #fff; padding: 9px 14px; } .telefon ul { list-style: none; margin: 10px; padding: 0; border-radius: 10px; overflow: hidden; background: #eceef0; }
+.telefon li { display: flex; justify-content: space-between; gap: 8px; padding: 9px 10px; } .telefon li:nth-child(odd) { background: #dcdee0; } .telefon small { display: block; color: #59626a; font-size: 13px; }
+.telefon p { font-size: 13px; margin: 0; padding: 0 12px 12px; color: #59626a; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px 32px; margin: 18px 0 0; } dt { font-weight: 700; } dd { margin: 2px 0 0; color: var(--soluk); }
+.kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 14px; padding: 22px; margin-top: 12px; } .kart p:last-child, .kart ul:last-child { margin-bottom: 0; }
+.metin { max-width: 760px; } .metin h1 { font-size: 34px; } .metin h2 { margin-top: 34px; } .metin li { margin: 6px 0; }
+.eksik { background: #ffe08a; color: #3d2c00; padding: 1px 6px; border-radius: 4px; font-weight: 700; }
+footer { border-top: 1px solid var(--cizgi); color: var(--soluk); font-size: 15px; }
